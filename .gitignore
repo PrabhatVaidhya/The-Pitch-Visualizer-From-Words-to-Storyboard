@@ -1,0 +1,14 @@
+# Environments
+.env
+.env.local
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor directories and files
+.vscode
+.idea
+.DS_Store
